@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security report
+    url: mailto:198166775+kin0kaze23@users.noreply.github.com
+    about: Report vulnerabilities privately via email.
