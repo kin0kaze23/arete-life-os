@@ -6,6 +6,8 @@
 
 Local‑first Life OS with encrypted vault, AI mentor, and a three‑column execution dashboard.
 
+> **Status: archived** — kept as a reference snapshot; no longer actively maintained.
+
 ## Run Locally
 
 **Prerequisites:** Node.js 20.x via `nvm`
